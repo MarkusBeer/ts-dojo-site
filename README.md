@@ -23,7 +23,7 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
   schaltet die Jekyll-Verarbeitung ab.
 - Die Datenschutztexte sind mit `store/privacy-de.md` / `store/privacy-en.md` im (privaten)
   App-Repo synchron zu halten.
-- Einzige veröffentlichte Kontaktangabe: `ts-dojo@outlook.com`.
+- Verantwortlich (Datenschutz): Markus Beer; einzige Kontaktangabe: `ts-dojo@outlook.com`, keine Anschrift.
 
 Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo. / No reusable code here; the texts
 belong to ts-dojo.
