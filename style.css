@@ -90,3 +90,5 @@ li { margin: 0.25rem 0; }
 
 footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
 footer .wrap { padding-top: 1rem; padding-bottom: 1.5rem; }
+
+address { font-style: normal; line-height: 1.6; }
