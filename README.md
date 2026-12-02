@@ -12,6 +12,7 @@ page, served via GitHub Pages.
 | Datenschutz / privacy | [`de/datenschutz.html`](de/datenschutz.html) | [`en/privacy.html`](en/privacy.html) |
 | Support | [`de/support.html`](de/support.html) | [`en/support.html`](en/support.html) |
 | Impressum / imprint | [`de/impressum.html`](de/impressum.html) | [`en/imprint.html`](en/imprint.html) |
+| Browser-Demo / browser demo | [`demo/`](demo/index.html) | (gleiche Seite, Sprache umschaltbar / same page) |
 
 Live: <https://markusbeer.github.io/ts-dojo-site/>
 
@@ -20,6 +21,9 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
 - Reines HTML + eine CSS-Datei (`style.css`). **Keine externen Ressourcen** (keine Webfonts, CDNs,
   Analyse, Cookies, kein JavaScript) – die Datenschutzerklärung sagt genau das zu. Jede Seite hat
   dazu eine strenge Content-Security-Policy (`default-src 'none'; style-src 'self'`).
+- **Ausnahme `demo/`:** die Browser-Demo (Kapitel 1 der App). Sie ist gebaut, nicht von Hand
+  geschrieben, läuft mit JavaScript – nur eigene Dateien, nichts Externes – und hat ihre eigene CSP
+  in `demo/index.html`. Nichts darin von Hand ändern.
 - Bereitstellung direkt aus dem Branch `main` (Ordner `/`), ohne GitHub Actions. `.nojekyll`
   schaltet die Jekyll-Verarbeitung ab.
 - Die Datenschutztexte sind mit `store/privacy-de.md` / `store/privacy-en.md` im (privaten)
@@ -27,6 +31,20 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
 - Verantwortlich (Datenschutz): Markus Beer; Kontakt `ts-dojo@outlook.com`. Die Postanschrift steht
   nur im Impressum (`de/impressum.html`, `en/imprint.html`) – nötig, weil die Support-Seite um ein
   freiwilliges Trinkgeld bittet (§ 5 DDG).
+
+## Browser-Demo aktualisieren / refresh the demo
+
+Die Demo wird im (privaten) App-Repo gebaut: `pnpm build:demo` erzeugt `dist-demo/` und prüft dabei,
+dass nur Kapitel 1 im Bundle steckt (Details: `docs/store.md` → „Web-Demo“ im App-Repo). Dann den
+Ordner `demo/` hier komplett durch den Inhalt von `dist-demo/` ersetzen (alte Dateien löschen, die
+Dateinamen enthalten Hashes), z. B. in PowerShell aus dem Ordner dieses Repos:
+
+```powershell
+Remove-Item -Recurse -Force demo; Copy-Item -Recurse ..\ts-dojo\dist-demo demo
+```
+
+Danach `demo/index.html` im Browser prüfen (über einen lokalen Server, nicht per `file://`) und
+committen. Merge nach `main` = sofort öffentlich.
 
 Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo. / No reusable code here; the texts
 belong to ts-dojo.

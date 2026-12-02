@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>ts-dojo – Demo</title>
+    <script type="module" crossorigin src="./assets/index-XaBB85Go.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DVzhqHgz.css">
+  </head>
+  <body class="booting">
+    <div id="boot" class="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <div class="brand brand-lg">ts<span>-dojo</span></div>
+        <div class="spinner" aria-hidden="true"></div>
+        <div id="boot-status" class="boot-status" data-i18n="boot.loading">Editor und TypeScript-Compiler werden geladen …</div>
+      </div>
+    </div>
+    <header class="topbar">
+      <button class="icon-btn" data-action="toggle-sidebar" data-icon="sidebar" aria-controls="sidebar" aria-label="Seitenleiste ein-/ausblenden" data-i18n-aria-label="topbar.toggleSidebar"></button>
+      <div class="brand">ts<span>-dojo</span></div>
+      <button id="btn-overview" class="btn" data-icon="grid" title="Kapitel-Übersicht (Strg+Alt+U)" aria-label="Kapitel-Übersicht" data-i18n-title="topbar.overviewTitle" data-i18n-aria-label="ov.title"><span class="btn-label" data-i18n="topbar.overview">Übersicht</span></button>
+      <button id="btn-search" class="search-btn" data-icon="search" title="Lektion suchen (Strg+K oder Strg+P)" aria-label="Lektion suchen" data-i18n-title="topbar.searchTitle" data-i18n-aria-label="pal.title"><span class="search-label" data-i18n="topbar.search">Lektion suchen …</span><kbd data-i18n="topbar.searchKbd">Strg K</kbd></button>
+      <div class="progress">
+        <div class="progress-track" role="progressbar" aria-label="Fortschritt" data-i18n-aria-label="topbar.progress" aria-valuemin="0" aria-valuenow="0" hidden>
+          <div class="progress-fill"></div>
+        </div>
+        <span class="progress-text" id="progress"></span>
+      </div>
+      <div class="actions">
+        <label class="switch" title="Inlay-Hints: zeigt die von TypeScript erschlossenen Typen im Code (Strg+Alt+T)" data-i18n-title="topbar.inlayTitle">
+          <input type="checkbox" id="inlay" role="switch" checked />
+          <span class="switch-track" aria-hidden="true"></span>
+          <span class="switch-label" data-i18n="topbar.inlay">Typen einblenden</span>
+        </label>
+        <button id="btn-reset" class="btn" data-icon="reset" title="Startcode wiederherstellen" data-i18n-title="topbar.resetTitle"><span class="btn-label" data-i18n="topbar.reset">Zurücksetzen</span></button>
+        <button id="btn-solution" class="btn" data-icon="bulb" title="Mit der Musterlösung vergleichen" data-i18n-title="topbar.solutionTitle"><span class="btn-label" data-i18n="topbar.solution">Lösung</span></button>
+        <span class="divider" aria-hidden="true"></span>
+        <button id="btn-theme" class="icon-btn"></button>
+        <div class="menu-wrap">
+          <button id="btn-settings" class="icon-btn" data-icon="gear" aria-label="Einstellungen" title="Einstellungen" data-i18n-aria-label="topbar.settings" data-i18n-title="topbar.settings" aria-haspopup="true" aria-expanded="false" aria-controls="settings-menu"></button>
+          <div id="settings-menu" class="menu" role="dialog" aria-label="Einstellungen" data-i18n-aria-label="topbar.settings" hidden></div>
+        </div>
+        <button id="btn-help" class="icon-btn" data-icon="help" aria-label="Tastenkürzel anzeigen" title="Tastenkürzel (?)" data-i18n-aria-label="topbar.helpLabel" data-i18n-title="topbar.helpTitle"></button>
+      </div>
+    </header>
+    <main class="layout">
+      <aside class="sidebar" id="sidebar" aria-label="Lektionen" data-i18n-aria-label="sidebar.label">
+        <nav id="lesson-list" class="lesson-list"></nav>
+        <section class="lesson">
+          <h1 id="lesson-title"></h1>
+          <details id="intro-box" class="intro-box" open>
+            <summary data-i18n="lesson.intro">Einführung</summary>
+            <div id="lesson-intro" class="intro"></div>
+          </details>
+          <p id="lesson-options" class="lesson-options" hidden></p>
+          <h2 id="checks-title"><span data-i18n="lesson.tasks">Aufgaben</span> <span id="checks-count" class="checks-count"></span></h2>
+          <ul id="checks" class="checks" aria-label="Checks dieser Lektion" data-i18n-aria-label="lesson.checksLabel"></ul>
+          <p id="checks-empty" class="empty-note" data-i18n="lesson.noTasks" hidden>Diese Lektion hat keine Aufgaben – sie ist zum freien Ausprobieren da. Schreib einfach Code; Fehler und Ausgabe siehst du rechts. Zum Gesamtfortschritt zählt sie nicht.</p>
+          <div class="hints">
+            <ol id="hints" class="hint-list"></ol>
+            <button id="btn-hint" class="hint-btn" type="button" title="Nächsten Hinweis aufdecken (Strg+Alt+H)" data-i18n-title="hints.title">Hinweis anzeigen</button>
+          </div>
+          <div id="success" class="success" role="status" hidden></div>
+        </section>
+      </aside>
+      <div class="splitter splitter-v" data-split="sidebar" aria-controls="sidebar" aria-label="Breite der Seitenleiste" data-i18n-aria-label="layout.sidebarWidth"></div>
+      <section class="editor-pane" aria-label="Editor" data-i18n-aria-label="layout.editor">
+        <div class="pane-title">lektion.ts <button id="checks-status" class="checks-status" type="button" title="Zu den Aufgaben" data-i18n-title="lesson.toTasks" hidden></button></div>
+        <div id="app-notice" class="notice notice-warn" role="alert" hidden></div>
+        <div id="lesson-notice" class="notice" role="status" hidden></div>
+        <div id="editor" class="editor"></div>
+      </section>
+      <div class="splitter splitter-v" data-split="output" aria-label="Breite des Ausgabebereichs" data-i18n-aria-label="layout.outputWidth"></div>
+      <section class="output-pane" aria-label="Compiler und Ausgabe" data-i18n-aria-label="layout.output">
+        <div class="watch-block">
+          <div class="pane-title">tsc --watch <span id="status" class="status" aria-live="polite"></span></div>
+          <pre id="watch" class="term"><span class="pending"><span class="spinner small" aria-hidden="true"></span><span data-i18n="watch.starting">Compiler startet …</span></span></pre>
+        </div>
+        <div class="splitter splitter-h" data-split="watch" aria-label="Höhe von tsc --watch und Ausgabe" data-i18n-aria-label="layout.watchHeight"></div>
+        <div class="console-block">
+          <div class="pane-title" data-i18n="console.title">Ausgabe (node lektion.ts)</div>
+          <pre id="console" class="term console"><span class="pending" data-i18n="console.waiting">wartet auf den Compiler …</span></pre>
+        </div>
+        <details class="js-details">
+          <summary class="pane-title"><span data-i18n="js.title">Erzeugtes JavaScript</span> <span class="kbd-hint" data-i18n="js.kbd">Strg+Alt+J</span></summary>
+          <pre id="js" class="term js"></pre>
+        </details>
+      </section>
+    </main>
+  </body>
+</html>
