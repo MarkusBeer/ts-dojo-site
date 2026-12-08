@@ -14,6 +14,18 @@ page, served via GitHub Pages.
 | Impressum / imprint | [`de/impressum.html`](de/impressum.html) | [`en/imprint.html`](en/imprint.html) |
 | Browser-Demo / browser demo | [`demo/`](demo/index.html) | (gleiche Seite, Sprache umschaltbar / same page) |
 
+**bash-dojo** (Schwester-App, Bash lernen / sister app, learn Bash) – im Ordner `bash-dojo/`:
+
+| Seite / page | Deutsch | English |
+| --- | --- | --- |
+| Start / home | [`bash-dojo/de/`](bash-dojo/de/index.html) | [`bash-dojo/en/`](bash-dojo/en/index.html) |
+| Datenschutz / privacy | [`bash-dojo/de/datenschutz.html`](bash-dojo/de/datenschutz.html) | [`bash-dojo/en/privacy.html`](bash-dojo/en/privacy.html) |
+| Support | [`bash-dojo/de/support.html`](bash-dojo/de/support.html) | [`bash-dojo/en/support.html`](bash-dojo/en/support.html) |
+| Impressum / imprint | [`bash-dojo/de/impressum.html`](bash-dojo/de/impressum.html) | [`bash-dojo/en/imprint.html`](bash-dojo/en/imprint.html) |
+
+Die bash-dojo-App verlinkt genau diese Pfade – nicht umbenennen. / The bash-dojo app links to exactly
+these paths – do not rename them.
+
 Live: <https://markusbeer.github.io/ts-dojo-site/>
 
 ## Regeln / rules
@@ -28,6 +40,7 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
   schaltet die Jekyll-Verarbeitung ab.
 - Die Datenschutztexte sind mit `store/privacy-de.md` / `store/privacy-en.md` im (privaten)
   App-Repo synchron zu halten.
+  Für bash-dojo ist die Grundlage `docs/store.md` → „Datenschutz“ im (privaten) bash-dojo-Repo.
 - Verantwortlich (Datenschutz): Markus Beer; Kontakt `ts-dojo@outlook.com`. Die Postanschrift steht
   nur im Impressum (`de/impressum.html`, `en/imprint.html`) – nötig, weil die Support-Seite um ein
   freiwilliges Trinkgeld bittet (§ 5 DDG).
@@ -46,5 +59,5 @@ Remove-Item -Recurse -Force demo; Copy-Item -Recurse ..\ts-dojo\dist-demo demo
 Danach `demo/index.html` im Browser prüfen (über einen lokalen Server, nicht per `file://`) und
 committen. Merge nach `main` = sofort öffentlich.
 
-Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo. / No reusable code here; the texts
-belong to ts-dojo.
+Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo bzw. bash-dojo. / No reusable code here;
+the texts belong to ts-dojo and bash-dojo.
