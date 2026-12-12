@@ -25,7 +25,7 @@
 </header>
 <main class="wrap">
   <h1>Privacy policy for bash-dojo</h1>
-  <p class="muted">Last updated: December 8, 2026</p>
+  <p class="muted">Last updated: December 11, 2026</p>
   <p>bash-dojo is a learning app for Bash and the Linux shell that runs entirely on your device. This
     policy covers the app and these pages (<code>/bash-dojo/</code> on this website).</p>
 
@@ -91,12 +91,40 @@
       and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection">data collection on GitHub Pages</a>.</li>
     <li>The legal basis is the legitimate interest in providing the website securely and reliably
       (Art. 6(1)(f) GDPR).</li>
-    <li>The bash-dojo pages set <strong>no cookies</strong>, use no JavaScript, no analytics or
-      tracking services, and load <strong>nothing from external servers</strong> (no fonts, no
-      scripts, no third-party images).</li>
+    <li>The bash-dojo pages set <strong>no cookies</strong>, use no analytics or tracking services,
+      and load <strong>nothing from external servers</strong> (no fonts, no scripts, no third-party
+      images). Only the browser demo uses JavaScript (see below); all other pages work without it.</li>
     <li>Links to other websites (e.g. to GitHub) only open them when you click them.</li>
     <li>bash-dojo shares this website with its sister app ts-dojo; its pages are covered by the
       <a href="../../en/privacy.html">ts-dojo privacy policy</a>.</li>
+  </ul>
+
+  <h3>Browser demo</h3>
+  <p>At <a href="../demo/">markusbeer.github.io/ts-dojo-site/bash-dojo/demo/</a> (“Try it in your
+    browser”) you can try the first chapter of bash-dojo right in your browser.</p>
+  <ul>
+    <li>For this, the demo page loads JavaScript – only from this website, nothing from third parties –
+      and runs it <strong>locally in your browser</strong>. The commands you type into the practice
+      terminal also run only there, in a simulated shell with no access to your real files.</li>
+    <li>The demo stores your progress and settings (solved lessons, last opened lesson, language,
+      theme, font size) <strong>only in your browser's local storage</strong> (localStorage, entries
+      starting with “bash-dojo-demo:”). None of it is transmitted – neither to the developer nor to
+      third parties. Storing this in your browser is permitted without consent under Section 25(2)
+      no. 2 TDDDG (German Telecommunications Digital Services Data Protection Act), because it is
+      strictly necessary for the function you asked for (remembering your progress).</li>
+    <li>The demo registers a small <strong>service worker</strong> in your browser that only applies
+      to its own folder. All it does is add technical security headers (“cross-origin isolation”) to
+      this website's responses, so that you can stop endless loops in the practice terminal right away
+      with Ctrl+C. It stores nothing, loads nothing from other servers and sends nothing. So that the
+      page reloads only once after setting it up, it remembers this for the browser session in
+      sessionStorage (“bash-dojo-demo:coi-reload”). This, too, is permitted without consent under
+      Section 25(2) no. 2 TDDDG.</li>
+    <li>No cookies, no account, no ads, no tracking, no analytics. The demo only loads its own files
+      from this website (some of them on demand).</li>
+    <li>When you open it, your browser loads the demo's files from GitHub Pages; GitHub processes
+      access data as described above.</li>
+    <li>To delete: in the demo, settings (gear) → “Reset progress …”, or clear the stored site data in
+      your browser (this also removes the service worker).</li>
   </ul>
 
   <h2>Contact by e-mail</h2>
