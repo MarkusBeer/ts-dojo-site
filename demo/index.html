@@ -8,8 +8,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
     <title>ts-dojo – Demo</title>
-    <script type="module" crossorigin src="./assets/index-LTKpNKqr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DVzhqHgz.css">
+    <script type="module" crossorigin src="./assets/index-C2nU7Q0a.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CnolA8NS.css">
   </head>
   <body class="booting">
     <div id="boot" class="boot" role="status" aria-live="polite">
@@ -60,6 +60,7 @@
           <h2 id="checks-title"><span data-i18n="lesson.tasks">Aufgaben</span> <span id="checks-count" class="checks-count"></span></h2>
           <ul id="checks" class="checks" aria-label="Checks dieser Lektion" data-i18n-aria-label="lesson.checksLabel"></ul>
           <p id="checks-empty" class="empty-note" data-i18n="lesson.noTasks" hidden>Diese Lektion hat keine Aufgaben – sie ist zum freien Ausprobieren da. Schreib einfach Code; Fehler und Ausgabe siehst du rechts. Zum Gesamtfortschritt zählt sie nicht.</p>
+          <section id="packages" class="packages" hidden></section>
           <div class="hints">
             <ol id="hints" class="hint-list"></ol>
             <button id="btn-hint" class="hint-btn" type="button" title="Nächsten Hinweis aufdecken (Strg+Alt+H)" data-i18n-title="hints.title">Hinweis anzeigen</button>
@@ -69,7 +70,8 @@
       </aside>
       <div class="splitter splitter-v" data-split="sidebar" aria-controls="sidebar" aria-label="Breite der Seitenleiste" data-i18n-aria-label="layout.sidebarWidth"></div>
       <section class="editor-pane" aria-label="Editor" data-i18n-aria-label="layout.editor">
-        <div class="pane-title">lektion.ts <button id="checks-status" class="checks-status" type="button" title="Zu den Aufgaben" data-i18n-title="lesson.toTasks" hidden></button></div>
+        <div class="pane-title editor-title"><span id="file-title">lektion.ts</span><div id="file-tabs" class="file-tabs" hidden></div><button id="checks-status" class="checks-status" type="button" title="Zu den Aufgaben" data-i18n-title="lesson.toTasks" hidden></button></div>
+        <div id="file-note" class="file-note" role="status"></div>
         <div id="app-notice" class="notice notice-warn" role="alert" hidden></div>
         <div id="lesson-notice" class="notice" role="status" hidden></div>
         <div id="editor" class="editor"></div>
@@ -86,7 +88,7 @@
           <pre id="console" class="term console"><span class="pending" data-i18n="console.waiting">wartet auf den Compiler …</span></pre>
         </div>
         <details class="js-details">
-          <summary class="pane-title"><span data-i18n="js.title">Erzeugtes JavaScript</span> <span class="kbd-hint" data-i18n="js.kbd">Strg+Alt+J</span></summary>
+          <summary class="pane-title"><span data-i18n="js.title">Erzeugtes JavaScript</span><span id="js-file" class="js-file"></span> <span class="kbd-hint" data-i18n="js.kbd">Strg+Alt+J</span></summary>
           <pre id="js" class="term js"></pre>
         </details>
       </section>
