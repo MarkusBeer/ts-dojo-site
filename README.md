@@ -26,6 +26,18 @@ page, served via GitHub Pages.
 Die bash-dojo-App verlinkt genau diese Pfade – nicht umbenennen. / The bash-dojo app links to exactly
 these paths – do not rename them.
 
+**py-dojo** (Schwester-App, Python lernen / sister app, learn Python) – im Ordner `py-dojo/`:
+
+| Seite / page | Deutsch | English |
+| --- | --- | --- |
+| Start / home | [`py-dojo/de/`](py-dojo/de/index.html) | [`py-dojo/en/`](py-dojo/en/index.html) |
+| Datenschutz / privacy | [`py-dojo/de/datenschutz.html`](py-dojo/de/datenschutz.html) | [`py-dojo/en/privacy.html`](py-dojo/en/privacy.html) |
+| Support | [`py-dojo/de/support.html`](py-dojo/de/support.html) | [`py-dojo/en/support.html`](py-dojo/en/support.html) |
+| Impressum / imprint | [`py-dojo/de/impressum.html`](py-dojo/de/impressum.html) | [`py-dojo/en/imprint.html`](py-dojo/en/imprint.html) |
+
+Auch hier gilt: Die py-dojo-App verlinkt genau diese Pfade – nicht umbenennen. / Same here: the py-dojo
+app links to exactly these paths – do not rename them.
+
 Live: <https://markusbeer.github.io/ts-dojo-site/>
 
 ## Regeln / rules
@@ -40,7 +52,8 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
   schaltet die Jekyll-Verarbeitung ab.
 - Die Datenschutztexte sind mit `store/privacy-de.md` / `store/privacy-en.md` im (privaten)
   App-Repo synchron zu halten.
-  Für bash-dojo ist die Grundlage `docs/store.md` → „Datenschutz“ im (privaten) bash-dojo-Repo.
+  Für bash-dojo ist die Grundlage `docs/store.md` → „Datenschutz“ im (privaten) bash-dojo-Repo,
+  für py-dojo `store/privacy-de.md` / `store/privacy-en.md` im (privaten) py-dojo-Repo.
 - Verantwortlich (Datenschutz): Markus Beer; Kontakt `ts-dojo@outlook.com`. Die Postanschrift steht
   nur im Impressum (`de/impressum.html`, `en/imprint.html`) – nötig, weil die Support-Seite um ein
   freiwilliges Trinkgeld bittet (§ 5 DDG).
@@ -59,5 +72,5 @@ Remove-Item -Recurse -Force demo; Copy-Item -Recurse ..\ts-dojo\dist-demo demo
 Danach `demo/index.html` im Browser prüfen (über einen lokalen Server, nicht per `file://`) und
 committen. Merge nach `main` = sofort öffentlich.
 
-Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo bzw. bash-dojo. / No reusable code here;
-the texts belong to ts-dojo and bash-dojo.
+Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo, bash-dojo bzw. py-dojo. / No reusable code here;
+the texts belong to ts-dojo, bash-dojo and py-dojo.
