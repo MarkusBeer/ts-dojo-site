@@ -45,6 +45,9 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
 - Reines HTML + eine CSS-Datei (`style.css`). **Keine externen Ressourcen** (keine Webfonts, CDNs,
   Analyse, Cookies, kein JavaScript) – die Datenschutzerklärung sagt genau das zu. Jede Seite hat
   dazu eine strenge Content-Security-Policy (`default-src 'none'; style-src 'self'`).
+- **JSON-LD ist erlaubt:** `de/index.html` und `en/index.html` enthalten einen Block
+  `<script type="application/ld+json">`. Das sind Daten für Suchmaschinen, kein Code; der Browser führt
+  ihn nicht aus, die CSP bleibt unverändert. Keine Bewertungen oder Nutzerzahlen erfinden.
 - **Ausnahme `demo/`:** die Browser-Demo (Kapitel 1 der App). Sie ist gebaut, nicht von Hand
   geschrieben, läuft mit JavaScript – nur eigene Dateien, nichts Externes – und hat ihre eigene CSP
   in `demo/index.html`. Nichts darin von Hand ändern.
@@ -57,6 +60,17 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
 - Verantwortlich (Datenschutz): Markus Beer; Kontakt `ts-dojo@outlook.com`. Die Postanschrift steht
   nur im Impressum (`de/impressum.html`, `en/imprint.html`) – nötig, weil die Support-Seite um ein
   freiwilliges Trinkgeld bittet (§ 5 DDG).
+
+## Nach einem neuen Store-Release / after a new Store release
+
+Erst ändern, wenn die Version im Store **veröffentlicht** ist:
+
+- Lektionszahl und Kapitel in `index.html`, `de/index.html`, `en/index.html` (Text, `description`,
+  Open Graph, JSON-LD), dazu die Liste der npm-Pakete.
+- Screenshots in `img/`: `*-de.webp` / `*-en.webp` (1600×900) und `og-*.png` (1200×630), erzeugt aus
+  `store/screenshots/` im App-Repo.
+- Neue oder entfernte Seiten in `sitemap.xml` (absolute URLs) nachtragen. Eine `robots.txt` hätte unter
+  `/ts-dojo-site/` keine Wirkung.
 
 ## Browser-Demo aktualisieren / refresh the demo
 

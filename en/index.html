@@ -5,11 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>ts-dojo – learn TypeScript, offline</title>
-<meta name="description" content="ts-dojo is a TypeScript learning app that runs completely offline on your PC.">
-<link rel="icon" href="data:,">
+<title>Learn TypeScript offline – ts-dojo, a free trainer for Windows</title>
+<meta name="description" content="ts-dojo is a free, offline TypeScript trainer for Windows: 66 interactive lessons, instant compiler feedback and errors explained in plain English. No account.">
+<link rel="canonical" href="https://markusbeer.github.io/ts-dojo-site/en/">
+<link rel="alternate" hreflang="de" href="https://markusbeer.github.io/ts-dojo-site/de/">
+<link rel="alternate" hreflang="en" href="https://markusbeer.github.io/ts-dojo-site/en/">
+<link rel="alternate" hreflang="x-default" href="https://markusbeer.github.io/ts-dojo-site/">
+<link rel="icon" href="../favicon.png" type="image/png" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="../style.css">
-<link rel="alternate" hreflang="de" href="../de/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ts-dojo">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:url" content="https://markusbeer.github.io/ts-dojo-site/en/">
+<meta property="og:title" content="Learn TypeScript offline with ts-dojo">
+<meta property="og:description" content="A free TypeScript trainer for Windows: 66 interactive lessons, instant compiler feedback, no account and no internet connection needed.">
+<meta property="og:image" content="https://markusbeer.github.io/ts-dojo-site/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A ts-dojo lesson: code editor in the middle, compiler errors with an explanation on the right">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ts-dojo",
+  "description": "Offline TypeScript trainer for Windows with 66 interactive lessons, instant compiler feedback and error messages explained in plain English.",
+  "url": "https://markusbeer.github.io/ts-dojo-site/en/",
+  "installUrl": "https://apps.microsoft.com/detail/9PLBZK8QNZ7X",
+  "image": "https://markusbeer.github.io/ts-dojo-site/img/og-en.png",
+  "screenshot": [
+    "https://markusbeer.github.io/ts-dojo-site/img/error-explained-en.webp",
+    "https://markusbeer.github.io/ts-dojo-site/img/playground-en.webp",
+    "https://markusbeer.github.io/ts-dojo-site/img/overview-en.webp"
+  ],
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "inLanguage": ["en", "de"],
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Person", "name": "Markus Beer" }
+}
+</script>
 </head>
 <body>
 <header>
@@ -24,30 +62,126 @@
   </div>
 </header>
 <main class="wrap">
-  <h1>Learn TypeScript – like with <code>tsc --watch</code></h1>
-  <p>ts-dojo is a learning app for TypeScript. You write code in small lessons, the TypeScript
-    compiler checks it instantly, and error messages are explained in plain language.</p>
-  <ul>
-    <li>66 lessons, including a project in six steps: your own expense tracker.</li>
-    <li>Playground with several files and twelve built-in npm packages, e.g. luxon and zod.</li>
-    <li>Runs completely offline on your Windows PC – no account, no sign-in.</li>
-    <li>No tracking, no ads, no analytics.</li>
-    <li>User interface and lessons in English and German.</li>
-  </ul>
-  <div class="card">
-    <p><strong><a href="../demo/">Try it in your browser</a></strong> – chapter 1 (6 lessons) runs right
-      here in your browser, no installation and no sign-in. Your progress stays in your browser only
-      (<a href="privacy.html">privacy</a>).</p>
+  <h1>Learn TypeScript offline, with the compiler looking over your shoulder</h1>
+  <p>ts-dojo is a free, offline TypeScript trainer for Windows. You work through 66 short lessons in a
+    real code editor. Every time you change something, the TypeScript compiler checks your code, and you
+    see its errors and your program's output right next to the editor. You can also open the JavaScript
+    your code turns into. It feels like having <code>tsc --watch</code> running in a project, except there
+    is nothing to set up.</p>
+
+  <div class="choices">
+    <a href="https://apps.microsoft.com/detail/9PLBZK8QNZ7X"><strong>Get it from the Microsoft Store</strong>Free, all 66 lessons, Windows 10 and 11</a>
+    <a href="../demo/"><strong>Try it in your browser</strong>Chapter 1 with 6 lessons, no installation</a>
   </div>
-  <div class="card">
-    <p><strong>Microsoft Store:</strong> <a href="https://apps.microsoft.com/detail/9PLBZK8QNZ7X">Get ts-dojo free in the Microsoft Store</a> –
-      all lessons, offline on your Windows PC.</p>
-  </div>
-  <h2>More</h2>
+
+  <figure>
+    <a href="../img/error-explained-en.webp"><img src="../img/error-explained-en.webp" width="1600" height="900"
+      alt="ts-dojo lesson “Type annotations”: the lesson text on the left, the code editor in the middle, and on the right compiler error TS2322 with an explanation, a wrong example and a corrected one"></a>
+    <figcaption>Click an error code such as TS2322 to see what it means and how to fix it.</figcaption>
+  </figure>
+
+  <h2>Who it is for</h2>
   <ul>
-    <li><a href="privacy.html">Privacy policy</a></li>
-    <li><a href="support.html">Support and FAQ</a></li>
+    <li><strong>Beginners.</strong> The first lesson explains what a variable and a type are. Knowing a
+      little JavaScript helps, but you don't need any TypeScript.</li>
+    <li><strong>JavaScript developers</strong> who want to pick up TypeScript by writing it rather than
+      watching videos about it.</li>
+    <li><strong>People who already use TypeScript</strong> and want to practice the harder parts, such as
+      generics, mapped types or conditional types.</li>
+    <li><strong>Anyone who is often offline</strong>, whether on a train or behind a strict
+      company network.</li>
   </ul>
+
+  <h2>How a lesson works</h2>
+  <ol>
+    <li>You read a short introduction to one idea.</li>
+    <li>You get some starter code that is broken or incomplete, and you change it in the editor.</li>
+    <li>The compiler reports what is still wrong while your program's output appears below it. As in
+      real life, the code runs even if there are type errors.</li>
+    <li>Automatic checks tick off each task as soon as you have solved it.</li>
+    <li>If you get stuck, you can reveal hints one at a time or compare your code with a sample
+      solution.</li>
+  </ol>
+  <p>Compiler messages can be cryptic, so ts-dojo explains about 120 TypeScript error codes in plain
+    English, each with an example. Write <code>// ^?</code> below a line and the app shows you the type
+    at that position.</p>
+
+  <h2>What you will learn</h2>
+  <p>The interactive TypeScript exercises are grouped into 13 chapters:</p>
+  <ul>
+    <li><strong>Basics:</strong> type annotations, functions, inference, interfaces, literal and union types</li>
+    <li><strong>Missing and unknown values:</strong> <code>strictNullChecks</code>, optional chaining, <code>unknown</code></li>
+    <li><strong>Functions in depth:</strong> callbacks, optional and rest parameters, overloads</li>
+    <li><strong>Working with unions:</strong> discriminated unions, exhaustiveness with <code>never</code>, type guards</li>
+    <li><strong>Generics and utility types:</strong> constraints, <code>keyof</code>, <code>Exclude</code>, <code>ReturnType</code></li>
+    <li><strong>Object types:</strong> tuples, <code>readonly</code>, <code>as const</code>, enums, <code>Record</code>, <code>Map</code> and <code>Set</code>, <code>satisfies</code></li>
+    <li><strong>Untrusted data:</strong> validating JSON, assertion functions, error handling</li>
+    <li><strong>Async and iteration:</strong> promises, <code>async</code> functions, generators</li>
+    <li><strong>Classes:</strong> getters and setters, private fields, abstract classes</li>
+    <li><strong>Modules and packages:</strong> <code>import</code> and <code>export</code>, type-only imports, using an npm package</li>
+    <li><strong>Transforming types:</strong> mapped types, template literal types</li>
+    <li><strong>Type-level logic:</strong> conditional types, <code>infer</code>, recursive and branded types</li>
+    <li><strong>Project:</strong> an expense tracker that you build in six steps, carrying your own code from
+      one step to the next</li>
+  </ul>
+  <figure>
+    <a href="../img/overview-en.webp"><img src="../img/overview-en.webp" width="1600" height="900" loading="lazy"
+      alt="Chapter overview in ts-dojo with the lessons of each chapter, from Basics and Functions in depth to Generics, Object types and Classes"></a>
+    <figcaption>The chapter overview shows what you have solved and what comes next.</figcaption>
+  </figure>
+
+  <h2>A playground with npm packages, even offline</h2>
+  <p>Besides the lessons there is a playground for your own ideas. You can split your code into several
+    files and import twelve npm packages that ship with the app, including their types. No
+    <code>npm install</code> required:</p>
+  <ul>
+    <li><strong>Dates and times:</strong> luxon, date-fns, dayjs</li>
+    <li><strong>Checking and transforming data:</strong> zod, lodash-es, immer, ts-pattern</li>
+    <li><strong>Event streams:</strong> rxjs</li>
+    <li><strong>IDs, exact decimals and test data:</strong> uuid, nanoid, decimal.js, @faker-js/faker</li>
+  </ul>
+  <figure>
+    <a href="../img/playground-en.webp"><img src="../img/playground-en.webp" width="1600" height="900" loading="lazy"
+      alt="The ts-dojo playground with two files: lektion.ts imports luxon and a list from students.ts, the compiler reports no errors and the output shows formatted dates"></a>
+    <figcaption>Two files and the luxon package in the playground.</figcaption>
+  </figure>
+
+  <h2>Free and private</h2>
+  <p>ts-dojo costs nothing and has no ads. There is no account to create, and the app does not track
+    you: your code and your progress stay on your PC. The <a href="privacy.html">privacy policy</a> has
+    the details.</p>
+
+  <h2>Frequently asked questions</h2>
+
+  <h3>Can I learn TypeScript without an internet connection?</h3>
+  <p>Yes. You need a connection once to install ts-dojo from the Microsoft Store. After that, the
+    lessons, the compiler and the npm packages all work offline.</p>
+
+  <h3>Do I have to install Node.js or VS Code?</h3>
+  <p>No. The editor and the TypeScript compiler are built into the app.</p>
+
+  <h3>Is ts-dojo really free?</h3>
+  <p>Yes, all lessons are included and nothing is locked behind a payment. If you like the app, you can
+    <a href="support.html#support-ts-dojo">leave a voluntary tip</a>.</p>
+
+  <h3>Does it run on macOS or Linux?</h3>
+  <p>The app is for Windows 10 and 11 only. On other systems you can use the
+    <a href="../demo/">browser demo</a>, which contains the first chapter.</p>
+
+  <h3>Which languages does the app speak?</h3>
+  <p>English and German. You can switch in the settings at any time, for the interface as well as the
+    lessons.</p>
+
+  <h3>Can I move my progress to another PC?</h3>
+  <p>Yes. Export it to a file on one PC and import that file on the other. The
+    <a href="support.html">support page</a> explains how.</p>
+
+  <div class="card">
+    <p><strong>Ready to start?</strong> <a href="https://apps.microsoft.com/detail/9PLBZK8QNZ7X">Install ts-dojo
+      from the Microsoft Store</a> or <a href="../demo/">try the first chapter in your browser</a>.</p>
+  </div>
+  <p class="muted">TypeScript is a trademark of Microsoft. ts-dojo is an independent project and is not
+    affiliated with Microsoft.</p>
 </main>
 <footer>
   <div class="wrap">
