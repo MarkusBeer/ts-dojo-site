@@ -5,11 +5,13 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
     <meta name="referrer" content="no-referrer" />
     <link rel="icon" href="data:," />
+    <meta name="description" content="Try ts-dojo in your browser: six interactive TypeScript lessons and a playground, no sign-up. Sechs interaktive TypeScript-Lektionen und eine Spielwiese, ohne Anmeldung." />
+    <link rel="canonical" href="https://markusbeer.github.io/ts-dojo-site/demo/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
-    <title>ts-dojo – Demo</title>
-    <script type="module" crossorigin src="./assets/index-C2nU7Q0a.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CnolA8NS.css">
+    <title>ts-dojo – Demo: learn TypeScript in your browser / TypeScript im Browser lernen</title>
+    <script type="module" crossorigin src="./assets/index-D6F5y8Dz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BzMq_NRh.css">
   </head>
   <body class="booting">
     <div id="boot" class="boot" role="status" aria-live="polite">
@@ -52,6 +54,7 @@
         <nav id="lesson-list" class="lesson-list"></nav>
         <section class="lesson">
           <h1 id="lesson-title"></h1>
+          <div id="play-actions" class="play-actions" role="group" hidden></div>
           <details id="intro-box" class="intro-box" open>
             <summary data-i18n="lesson.intro">Einführung</summary>
             <div id="lesson-intro" class="intro"></div>
@@ -84,7 +87,8 @@
         </div>
         <div class="splitter splitter-h" data-split="watch" aria-label="Höhe von tsc --watch und Ausgabe" data-i18n-aria-label="layout.watchHeight"></div>
         <div class="console-block">
-          <div class="pane-title" data-i18n="console.title">Ausgabe (node lektion.ts)</div>
+          <div class="pane-title"><span id="console-title" class="console-title">Ausgabe (node lektion.ts)</span></div>
+          <div id="idle-note" class="idle-note" role="status"></div>
           <pre id="console" class="term console"><span class="pending" data-i18n="console.waiting">wartet auf den Compiler …</span></pre>
         </div>
         <details class="js-details">
