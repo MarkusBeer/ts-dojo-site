@@ -38,6 +38,19 @@ these paths – do not rename them.
 Auch hier gilt: Die py-dojo-App verlinkt genau diese Pfade – nicht umbenennen. / Same here: the py-dojo
 app links to exactly these paths – do not rename them.
 
+**ts-dungeon** (Schwester-App, TypeScript als Pixel-Rollenspiel / sister app, TypeScript as a pixel
+role-playing game) – im Ordner `ts-dungeon/`:
+
+| Seite / page | Deutsch | English |
+| --- | --- | --- |
+| Start / home | [`ts-dungeon/de/`](ts-dungeon/de/index.html) | [`ts-dungeon/en/`](ts-dungeon/en/index.html) |
+| Datenschutz / privacy | [`ts-dungeon/de/datenschutz.html`](ts-dungeon/de/datenschutz.html) | [`ts-dungeon/en/privacy.html`](ts-dungeon/en/privacy.html) |
+| Support | [`ts-dungeon/de/support.html`](ts-dungeon/de/support.html) | [`ts-dungeon/en/support.html`](ts-dungeon/en/support.html) |
+| Impressum / imprint | [`ts-dungeon/de/impressum.html`](ts-dungeon/de/impressum.html) | [`ts-dungeon/en/imprint.html`](ts-dungeon/en/imprint.html) |
+
+Diese Pfade sind für die ts-dungeon-App und den Store-Eintrag vorgesehen – nicht umbenennen. / These paths
+are reserved for the ts-dungeon app and its Store listing – do not rename them.
+
 Live: <https://markusbeer.github.io/ts-dojo-site/>
 
 ## Regeln / rules
@@ -56,7 +69,8 @@ Live: <https://markusbeer.github.io/ts-dojo-site/>
 - Die Datenschutztexte sind mit `store/privacy-de.md` / `store/privacy-en.md` im (privaten)
   App-Repo synchron zu halten.
   Für bash-dojo ist die Grundlage `docs/store.md` → „Datenschutz“ im (privaten) bash-dojo-Repo,
-  für py-dojo `store/privacy-de.md` / `store/privacy-en.md` im (privaten) py-dojo-Repo.
+  für py-dojo `store/privacy-de.md` / `store/privacy-en.md` im (privaten) py-dojo-Repo,
+  für ts-dungeon `docs/store.md` → „Datenschutz“ im (privaten) ts-dungeon-Repo.
 - Verantwortlich (Datenschutz): Markus Beer; Kontakt `ts-dojo@outlook.com`. Die Postanschrift steht
   nur im Impressum (`de/impressum.html`, `en/imprint.html`) – nötig, weil die Support-Seite um ein
   freiwilliges Trinkgeld bittet (§ 5 DDG).
@@ -86,5 +100,5 @@ Remove-Item -Recurse -Force demo; Copy-Item -Recurse ..\ts-dojo\dist-demo demo
 Danach `demo/index.html` im Browser prüfen (über einen lokalen Server, nicht per `file://`) und
 committen. Merge nach `main` = sofort öffentlich.
 
-Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo, bash-dojo bzw. py-dojo. / No reusable code here;
-the texts belong to ts-dojo, bash-dojo and py-dojo.
+Kein Code zum Wiederverwenden; die Texte gehören zu ts-dojo, bash-dojo, py-dojo bzw. ts-dungeon. / No reusable code here;
+the texts belong to ts-dojo, bash-dojo, py-dojo and ts-dungeon.
