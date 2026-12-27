@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Learn TypeScript offline – ts-dojo, a free trainer for Windows</title>
-<meta name="description" content="ts-dojo is a free, offline TypeScript trainer for Windows: 66 interactive lessons, instant compiler feedback and errors explained in plain English. No account.">
+<meta name="description" content="ts-dojo is a free, offline TypeScript trainer for Windows: 79 interactive lessons, instant compiler feedback and errors explained in plain English. No account.">
 <link rel="canonical" href="https://markusbeer.github.io/ts-dojo-site/en/">
 <link rel="alternate" hreflang="de" href="https://markusbeer.github.io/ts-dojo-site/de/">
 <link rel="alternate" hreflang="en" href="https://markusbeer.github.io/ts-dojo-site/en/">
@@ -20,7 +20,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:url" content="https://markusbeer.github.io/ts-dojo-site/en/">
 <meta property="og:title" content="Learn TypeScript offline with ts-dojo">
-<meta property="og:description" content="A free TypeScript trainer for Windows: 66 interactive lessons, instant compiler feedback, no account and no internet connection needed.">
+<meta property="og:description" content="A free TypeScript trainer for Windows: 79 interactive lessons, instant compiler feedback, no account and no internet connection needed.">
 <meta property="og:image" content="https://markusbeer.github.io/ts-dojo-site/img/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,7 +31,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "ts-dojo",
-  "description": "Offline TypeScript trainer for Windows with 66 interactive lessons, instant compiler feedback and error messages explained in plain English.",
+  "description": "Offline TypeScript trainer for Windows with 79 interactive lessons, instant compiler feedback and error messages explained in plain English.",
   "url": "https://markusbeer.github.io/ts-dojo-site/en/",
   "installUrl": "https://apps.microsoft.com/detail/9PLBZK8QNZ7X",
   "image": "https://markusbeer.github.io/ts-dojo-site/img/og-en.png",
@@ -63,14 +63,14 @@
 </header>
 <main class="wrap">
   <h1>Learn TypeScript offline, with the compiler looking over your shoulder</h1>
-  <p>ts-dojo is a free, offline TypeScript trainer for Windows. You work through 66 short lessons in a
+  <p>ts-dojo is a free, offline TypeScript trainer for Windows. You work through 79 short lessons in a
     real code editor. Every time you change something, the TypeScript compiler checks your code, and you
     see its errors and your program's output right next to the editor. You can also open the JavaScript
     your code turns into. It feels like having <code>tsc --watch</code> running in a project, except there
     is nothing to set up.</p>
 
   <div class="choices">
-    <a href="https://apps.microsoft.com/detail/9PLBZK8QNZ7X"><strong>Get it from the Microsoft Store</strong>Free, all 66 lessons, Windows 10 and 11</a>
+    <a href="https://apps.microsoft.com/detail/9PLBZK8QNZ7X"><strong>Get it from the Microsoft Store</strong>Free, all 79 lessons, Windows 10 and 11</a>
     <a href="../demo/"><strong>Try it in your browser</strong>Chapter 1 with 6 lessons, no installation</a>
   </div>
 
@@ -107,7 +107,7 @@
     at that position.</p>
 
   <h2>What you will learn</h2>
-  <p>The interactive TypeScript exercises are grouped into 13 chapters:</p>
+  <p>The interactive TypeScript exercises are grouped into 16 chapters:</p>
   <ul>
     <li><strong>Basics:</strong> type annotations, functions, inference, interfaces, literal and union types</li>
     <li><strong>Missing and unknown values:</strong> <code>strictNullChecks</code>, optional chaining, <code>unknown</code></li>
@@ -119,10 +119,14 @@
     <li><strong>Async and iteration:</strong> promises, <code>async</code> functions, generators</li>
     <li><strong>Classes:</strong> getters and setters, private fields, abstract classes</li>
     <li><strong>Modules and packages:</strong> <code>import</code> and <code>export</code>, type-only imports, using an npm package</li>
+    <li><strong>Packages in practice:</strong> typical tasks with luxon, ts-pattern, immer, lodash-es and decimal.js</li>
     <li><strong>Transforming types:</strong> mapped types, template literal types</li>
     <li><strong>Type-level logic:</strong> conditional types, <code>infer</code>, recursive and branded types</li>
-    <li><strong>Project:</strong> an expense tracker that you build in six steps, carrying your own code from
-      one step to the next</li>
+    <li><strong>Expense tracker project:</strong> a program that you build in six steps, carrying your own code
+      from one step to the next</li>
+    <li><strong>Writing tests:</strong> your own tests, which have to catch faulty versions of a function</li>
+    <li><strong>Appointment planner project:</strong> five steps with several files, time zones, recurring
+      appointments and a week overview</li>
   </ul>
   <figure>
     <a href="../img/overview-en.webp"><img src="../img/overview-en.webp" width="1600" height="900" loading="lazy"
@@ -131,8 +135,9 @@
   </figure>
 
   <h2>A playground with npm packages, even offline</h2>
-  <p>Besides the lessons there is a playground for your own ideas. You can split your code into several
-    files and import twelve npm packages that ship with the app, including their types. No
+  <p>Besides the lessons you get as many playgrounds as you like for your own ideas. You can split your code
+    into several files, open and save whole folders, and import twelve npm packages that ship with the app,
+    including their types. No
     <code>npm install</code> required:</p>
   <ul>
     <li><strong>Dates and times:</strong> luxon, date-fns, dayjs</li>
